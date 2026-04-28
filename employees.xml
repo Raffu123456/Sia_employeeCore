@@ -1,0 +1,3 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Company>
+    <Employee><ID>12345</ID><Name>Ralph Andreson C. Manila</Name><Role>Programmer</Role><Status>Active</Status></Employee><Employee><ID>123456</ID><Name>Charles David Rapiza</Name><Role>Fullstack Dev</Role><Status>Active</Status></Employee><Employee><ID>122</ID><Name>Briner Melecio</Name><Role>back end dev</Role><Status>Active</Status></Employee><Employee><ID>123456</ID><Name>Jason bro</Name><Role>full stack dev</Role><Status>Active</Status></Employee></Company>
